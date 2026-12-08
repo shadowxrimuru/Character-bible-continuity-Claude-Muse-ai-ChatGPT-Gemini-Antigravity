@@ -1,0 +1,4 @@
+part,shot,timecode,story_day,character,costume_state,hair_state,prop_state,emotion,camera_angle,reference_used,approved_take,drift_notes,drift_status
+Part 1,shot 01,00:00,Day 1 morning,Agus,"clean, sleeves down",neat under caping,"parang at hip, clean",calm,"wide, grove + house",pack #2 (three-quarter),take 2,,ok
+Part 1,shot 03,00:42,Day 1 morning,Mbah Kamil,clean,neat under caping,cane in hand,grave,"medium, road",pack #2 (three-quarter),take 3,Rendered with peci instead of caping; fixed to caping and re-rendered,fixed
+Part 1,shot 05,01:20,Day 1 morning,Agus,"left sleeve torn (snagged on banana leaf)",neat under caping,"parang in hand, clean",determined,"close-up, hands + parang",pack #7 (determined),take 1,Sleeve tear is a STORY change — carried in every later row,ok
